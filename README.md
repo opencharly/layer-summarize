@@ -43,7 +43,7 @@ The candy's `plan:` asserts both binaries, the unpacked scoped package, and that
 - `charly.yml` — the `summarize:` candy entity (the `require:` on `layer-nodejs`
   and the `check:` probes) and the embedded `summarize-skill:` skill entity.
 - `package.json` — pins `@steipete/summarize` for the global npm install.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
